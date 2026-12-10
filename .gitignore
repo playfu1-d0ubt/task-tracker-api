@@ -4,3 +4,4 @@ __pycache__/
 *_out.csv
 .env
 *.db
+.pytest_cache/
