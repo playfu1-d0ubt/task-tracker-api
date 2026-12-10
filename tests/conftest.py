@@ -1,7 +1,8 @@
 """Shared setup for the task tracker tests."""
 
-import db
 import pytest
+
+import db
 
 
 @pytest.fixture

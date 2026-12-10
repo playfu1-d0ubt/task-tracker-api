@@ -1,7 +1,8 @@
 """A small task tracker API built with Flask and SQLite."""
 
-import db
 from flask import Flask, jsonify, request
+
+import db
 
 app = Flask(__name__)
 db.init_db()  # make sure the table exists when the app starts
